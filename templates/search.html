@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Book</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f0f0f0;">
+
+    <h2 style="text-align:center; color: #333;">Search Book by ISBN</h2>
+
+    <form method="post" action="/search" style="text-align:center; margin-top: 20px;">
+        <input type="text" name="isbn" placeholder="Enter ISBN"
+               style="padding: 10px; width: 250px; border: 1px solid #ccc; border-radius: 5px;" required />
+        <input type="submit" value="Search"
+               style="padding: 10px 20px; background-color: #71c4eb; color: white; border: none; border-radius: 5px; cursor: pointer;" />
+    </form>
+
+    {% if result %}
+        <h3 style="text-align:center; color: #f5a04a;">Book Found:</h3>
+        <table border="1" align="center" style="margin-top: 10px; border-collapse: collapse;">
+            <tr style="background-color: #7ad9ff; color: white;">
+                <th>ISBN</th><th>Name</th><th>Publisher</th><th>Price</th>
+            </tr>
+            <tr style="text-align: center; background-color: #fff;">
+                <td>{{ result['isbn'] }}</td>
+                <td>{{ result['name'] }}</td>
+                <td>{{ result['publisher'] }}</td>
+                <td>{{ result['price'] }}</td>
+            </tr>
+        </table>
+    {% elif result is not none %}
+        <p style="text-align:center; color:red; margin-top: 20px;">Book not found.</p>
+    {% endif %}
+
+</body>
+</html>

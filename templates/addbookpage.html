@@ -1,0 +1,61 @@
+<!-- <head>
+    <title>Book App</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+
+
+
+<h2 style="color:brown;text-align: center;"> Book Registration Page</h2>
+
+
+<form action="/addbook">
+    <table border="1">
+        <tr>
+            <td>Enter the Book ISBN</td>
+            <td><input type="text" name="isbn" /></td>
+        </tr>
+        <tr>
+            <td>Enter the Book Name</td>
+            <td><input type="text" name="name" /></td>
+        </tr>
+        <tr>
+            <td>Enter the Book Publisher</td>
+            <td><input type="text" name="publisher" /></td>
+        </tr>
+        <tr>
+            <td>Enter the Book Price</td>
+            <td><input type="number" name="price" /></td>
+        </tr>
+
+    </table>
+    <input type="submit" value="Add Book" />
+</form> -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Book</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f0f0f0;">
+    <h2 style="color: brown; text-align: center;">Book Registration Page</h2>
+
+    <form action="/addbook" style="width: 400px; margin: auto; background-color: #fff; padding: 20px; border-radius: 10px;">
+        <label>Enter the Book ISBN</label><br>
+        <input type="text" name="isbn" style="width: 95%; padding: 8px; margin-bottom: 10px;" required /><br>
+
+        <label>Enter the Book Name</label><br>
+        <input type="text" name="name" style="width: 95%; padding: 8px; margin-bottom: 10px;" required /><br>
+
+        <label>Enter the Book Publisher</label><br>
+        <input type="text" name="publisher" style="width: 95%; padding: 8px; margin-bottom: 10px;" required /><br>
+
+        <label>Enter the Book Price</label><br>
+        <input type="number" name="price" step="0.01" style="width: 95%; padding: 8px; margin-bottom: 20px;" required /><br>
+
+        <input type="submit" value="Add Book"
+               style="width: 100%; padding: 10px; background-color: #51daca; color: white; border: none; border-radius: 5px;" />
+    </form>
+</body>
+</html>
